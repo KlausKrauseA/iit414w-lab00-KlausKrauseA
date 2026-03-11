@@ -1,0 +1,38 @@
+# FastF1 / data caches
+fastf1_cache/
+cache/
+.fastf1_cache/
+doc_cache/
+
+# Downloaded data — notebooks must fetch at runtime
+data/
+*.csv
+*.parquet
+*.pkl
+*.feather
+*.h5
+*.hdf5
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+*.env
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
