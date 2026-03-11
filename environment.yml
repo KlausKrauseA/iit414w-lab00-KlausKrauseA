@@ -1,0 +1,16 @@
+name: iit414w-lab00
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - numpy
+  - pandas
+  - matplotlib
+  - requests
+  - pip:
+      - fastf1
